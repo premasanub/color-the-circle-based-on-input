@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Web Page</title>
+    <link rel="stylesheet" href="styles.css">
+    </head>
+<body>
+    <input type="text" id="input" placeholder="Enter Your Color">
+    <div id="circle"></div>
+   
+ <script>
+        
+const circle = document.querySelector("div");
+const input = document.querySelector("#input");
+
+input.addEventListener("change",()=>{
+    console.log(input.value);
+    
+    circle.style.backgroundColor = input.value;
+})
+    </script>
+    </body>
+</html>
